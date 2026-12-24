@@ -1,8 +1,8 @@
-%global hyprland_commit f6bd81b95e609ea1ca1baa8bd1adabd9bcfa1d3c
+%global hyprland_commit eb2e20647629e210ea5e8add5a05ebc103a3fdd8
 %global hyprland_shortcommit %(c=%{hyprland_commit}; echo ${c:0:7})
-%global bumpver 44
-%global commits_count 8549
-%global commit_date Wed Dec 23 09:27:48 2026
+%global bumpver 45
+%global commits_count 8553
+%global commit_date Mon Dec 14 02:10:53 2026
 
 %global protocols_commit null
 %global protocols_shortcommit %(c=%{protocols_commit}; echo ${c:0:7})
